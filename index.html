@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Big Planetarium | The Milky Way</title>
+  <meta name="description" content="Explore the Milky Way with Big Planetarium: a fun, accessible introduction to our galaxy and its planets." />
+  <link rel="stylesheet" href="css/styles.css" />
+  <script defer src="js/main.js"></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Big Planetarium home">
+        <span class="brand-mark" aria-hidden="true">🪐</span>
+        <span class="brand-text">Big Planetarium</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <button class="nav-toggle" type="button"
+          aria-expanded="false"
+          aria-controls="primary-menu">
+          Menu
+        </button>
+
+        <ul id="primary-menu" class="nav-list">
+          <li><a aria-current="page" href="index.html">Milky Way</a></li>
+          <li><a href="planets.html">Planets</a></li>
+          <li><a href="mars.html">Mars</a></li>
+        </ul>
+      </nav>
+
+      <button class="contrast-toggle" type="button" data-contrast-toggle>
+        High contrast
+      </button>
+    </div>
+  </header>
+
+  <main id="main" class="container" tabindex="-1">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-text">
+        <h1 id="hero-title">Welcome to the Milky Way</h1>
+        <p class="lead">
+          The Milky Way is a huge spiral galaxy filled with stars, planets, gas, dust—and big questions.
+          Let’s explore it together in a way that’s clear, fun, and for everyone.
+        </p>
+
+        <div class="hero-actions">
+          <a class="button" href="planets.html">Explore the planets</a>
+          <a class="button button-ghost" href="mars.html">Visit Mars</a>
+        </div>
+
+        <div class="fact-box" role="region" aria-labelledby="fact-title">
+          <h2 id="fact-title" class="h3">Quick space fact</h2>
+          <p id="fact-output" class="fact-output" aria-live="polite">
+            Click “New fact” to learn something cool.
+          </p>
+          <button class="button button-small" type="button" data-fact-button>
+            New fact
+          </button>
+        </div>
+      </div>
+
+      <figure class="hero-media">
+        <img
+          src="c:\Users\kkavr\OneDrive\Desktop\dev pictuses\Milky-Way-in-Antarctica.jpg"
+          alt="A wide view of a star-filled night sky representing the Milky Way."
+          loading="lazy"
+          width="900"
+          height="600"
+        />
+        <figcaption>
+          The Milky Way is our home galaxy.
+        </figcaption>
+      </figure>
+    </section>
+
+    <section class="grid" aria-labelledby="overview-title">
+      <h2 id="overview-title">What you’ll find on this website</h2>
+
+      <article class="card">
+        <h3>Milky Way overview</h3>
+        <p>
+          A friendly introduction to what a galaxy is, where we are, and how planets fit into the bigger picture.
+        </p>
+      </article>
+
+      <article class="card">
+        <h3>Planet pages</h3>
+        <p>
+          Each planet has a summary, key stats, and images—written to be understandable without dumbing things down.
+        </p>
+      </article>
+
+      <article class="card">
+        <h3>Interactive learning</h3>
+        <p>
+          Small interactions like fact generators, filters, and collapsible sections make exploring feel playful.
+        </p>
+      </article>
+    </section>
+
+    <section class="media" aria-labelledby="media-title">
+      <h2 id="media-title">Watch: a tour of our galaxy</h2>
+      <p>
+   
+      </p>
+
+      <div class="video-wrapper" role="group" aria-label="Embedded video">
+        <iframe
+          title="Milky Way overview video"
+          src="https://www.youtube-nocookie.com/embed/1G8XlxQ9VgU"
+          loading="lazy"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen>
+        </iframe>
+      </div>
+
+      <h3>Listen: gentle space ambience</h3>
+      <p>
+        
+      </p>
+
+      <audio controls preload="none">
+        <source src="media/space-ambience.mp3" type="audio/mpeg" />
+        
+      </audio>
+    </section>
+
+    <section class="accordion" aria-labelledby="faq-title">
+      <h2 id="faq-title">Milky Way mini FAQ</h2>
+
+      <details>
+        <summary>What is a galaxy?</summary>
+        <p>
+          A galaxy is a massive collection of stars, planets, gas, dust, and dark matter, all held together by gravity.
+        </p>
+      </details>
+
+      <details>
+        <summary>Where are we in the Milky Way?</summary>
+        <p>
+          Our Solar System is in one of the Milky Way’s spiral arms. We orbit the galaxy’s center, just like other stars do.
+        </p>
+      </details>
+
+      <details>
+        <summary>How many planets are in our Solar System?</summary>
+        <p>
+          There are eight planets: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, and Neptune.
+        </p>
+      </details>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+      <p>
+        © <span id="year"></span> Big Planetarium • Made to be accessible and welcoming.
+      </p>
+      <p class="small">
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

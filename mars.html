@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Big Planetarium | Mars</title>
+  <meta name="description" content="Explore Mars: key facts, quick explanations, and accessible interactive content." />
+  <link rel="stylesheet" href="css/styles.css" />
+  <script defer src="js/main.js"></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Big Planetarium home">
+        <span class="brand-mark" aria-hidden="true">🪐</span>
+        <span class="brand-text">Big Planetarium</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <button class="nav-toggle" type="button"
+          aria-expanded="false"
+          aria-controls="primary-menu">
+          Menu
+        </button>
+
+        <ul id="primary-menu" class="nav-list">
+          <li><a href="index.html">Milky Way</a></li>
+          <li><a href="planets.html">Planets</a></li>
+          <li><a aria-current="page" href="mars.html">Mars</a></li>
+        </ul>
+      </nav>
+
+      <button class="contrast-toggle" type="button" data-contrast-toggle>
+        High contrast
+      </button>
+    </div>
+  </header>
+
+  <main id="main" class="container" tabindex="-1">
+    <header class="page-header">
+      <h1>Mars</h1>
+      <p class="lead">
+        Mars is rocky, dusty, and cold—yet it’s one of the most “Earth-like” worlds we know.
+      </p>
+    </header>
+
+    <section class="split" aria-label="Mars overview">
+      <figure>
+        <img
+          src="c:\Users\kkavr\OneDrive\Desktop\dev pictuses\planet-mars.jpg"
+          alt="A reddish planet surface view representing Mars."
+          loading="lazy"
+          width="900"
+          height="600"
+        />
+        <figcaption>
+          Mars is often called the “Red Planet” because of iron-rich dust on its surface.
+        </figcaption>
+      </figure>
+
+      <article class="card">
+        <h2 class="h3">Mars at a glance</h2>
+
+        <table class="data-table">
+          <caption>Quick stats (approximate)</caption>
+          <tbody>
+            <tr>
+              <th scope="row">Type</th>
+              <td>Rocky (terrestrial)</td>
+            </tr>
+            <tr>
+              <th scope="row">Day length</th>
+              <td>About 24.6 hours</td>
+            </tr>
+            <tr>
+              <th scope="row">Moons</th>
+              <td>2 (Phobos and Deimos)</td>
+            </tr>
+            <tr>
+              <th scope="row">Why it looks red</th>
+              <td>Rusty iron minerals in dust</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <p class="small">
+    
+        </p>
+      </article>
+    </section>
+
+    <section class="card" aria-labelledby="compare-title">
+      <h2 id="compare-title">Quick interaction: Earth–Mars gravity</h2>
+      <p>
+        Use the slider to see how your weight would feel on Mars (very roughly!).
+        This is just a learning model, not a medical or engineering tool.
+      </p>
+
+      <div class="field">
+        <label for="earth-weight">Your weight on Earth (kg)</label>
+        <input
+          id="earth-weight"
+          type="range"
+          min="20"
+          max="150"
+          value="70"
+          step="1"
+          data-earth-weight
+        />
+        <output class="output" data-earth-output>70 kg</output>
+      </div>
+
+      <p class="result" aria-live="polite">
+        On Mars, that would feel like: <strong><span data-mars-output>26.6</span> kg</strong>
+      </p>
+
+      <p class="small">
+        Mars surface gravity is ~0.38 of Earth’s, so the “felt weight” is smaller.
+      </p>
+    </section>
+
+    <section class="card" aria-labelledby="learn-title">
+      <h2 id="learn-title">Why scientists care about Mars</h2>
+      <ul class="bullets">
+        <li>It may have had rivers and lakes long ago.</li>
+        <li>It helps us understand how rocky planets change over time.</li>
+        <li>It’s a key target for robotic exploration—and maybe one day, humans.</li>
+      </ul>
+
+      <a class="button" href="planets.html">Back to all planets</a>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Big Planetarium</p>
+    </div>
+  </footer>
+</body>
+</html>

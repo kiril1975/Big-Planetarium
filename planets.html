@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Big Planetarium | Planets</title>
+  <meta name="description" content="Browse the planets in our Solar System with accessible descriptions and fun facts." />
+  <link rel="stylesheet" href="css/styles.css" />
+  <script defer src="js/main.js"></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Big Planetarium home">
+        <span class="brand-mark" aria-hidden="true">🪐</span>
+        <span class="brand-text">Big Planetarium</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <button class="nav-toggle" type="button"
+          aria-expanded="false"
+          aria-controls="primary-menu">
+          Menu
+        </button>
+
+        <ul id="primary-menu" class="nav-list">
+          <li><a href="index.html">Milky Way</a></li>
+          <li><a aria-current="page" href="planets.html">Planets</a></li>
+          <li><a href="mars.html">Mars</a></li>
+        </ul>
+      </nav>
+
+      <button class="contrast-toggle" type="button" data-contrast-toggle>
+        High contrast
+      </button>
+    </div>
+  </header>
+
+  <main id="main" class="container" tabindex="-1">
+    <header class="page-header">
+      <h1>Planets of our Solar System</h1>
+      <p class="lead">
+        Use the filter to quickly find a planet. Cards are keyboard-focusable and readable with screen readers.
+      </p>
+    </header>
+
+    <section class="toolbar" aria-label="Planet filters">
+      <div class="field">
+        <label for="planet-filter">Filter planets by name</label>
+        <input
+          id="planet-filter"
+          name="planet-filter"
+          type="search"
+          inputmode="search"
+          autocomplete="off"
+          placeholder="Type: Mars, Earth, Jupiter..."
+          data-planet-filter
+        />
+      </div>
+
+      <div class="field">
+        <label for="planet-group">Show</label>
+        <select id="planet-group" name="planet-group" data-planet-group>
+          <option value="all">All planets</option>
+          <option value="inner">Inner (rocky)</option>
+          <option value="outer">Outer (gas/ice giants)</option>
+        </select>
+      </div>
+    </section>
+
+    <section class="cards" aria-label="Planet cards">
+    
+      <article class="planet-card" data-planet="mercury" data-group="inner" tabindex="0">
+        <h2 class="h3">Mercury</h2>
+        <p>Small, fast, and closest to the Sun.</p>
+        <a class="text-link" href="https://en.wikipedia.org/wiki/Mercury_(planet)" target="_blank" rel="noopener">
+          Learn more (external)
+        </a>
+      </article>
+
+      <article class="planet-card" data-planet="venus" data-group="inner" tabindex="0">
+        <h2 class="h3">Venus</h2>
+        <p>Bright in our sky, with a thick, hot atmosphere.</p>
+        <a class="text-link" href="https://en.wikipedia.org/wiki/Venus" target="_blank" rel="noopener">
+          Learn more (external)
+        </a>
+      </article>
+
+      <article class="planet-card" data-planet="earth" data-group="inner" tabindex="0">
+        <h2 class="h3">Earth</h2>
+        <p>Our home world—liquid water and life (as far as we know).</p>
+        <a class="text-link" href="https://en.wikipedia.org/wiki/Earth" target="_blank" rel="noopener">
+          Learn more (external)
+        </a>
+      </article>
+
+      <article class="planet-card" data-planet="mars" data-group="inner" tabindex="0">
+        <h2 class="h3">Mars</h2>
+        <p>The red planet. Dusty, cold, and a top target for exploration.</p>
+        <a class="text-link" href="mars.html">Open the Mars page</a>
+      </article>
+
+      <article class="planet-card" data-planet="jupiter" data-group="outer" tabindex="0">
+        <h2 class="h3">Jupiter</h2>
+        <p>Largest planet. Famous for its giant storms.</p>
+        <a class="text-link" href="https://en.wikipedia.org/wiki/Jupiter" target="_blank" rel="noopener">
+          Learn more (external)
+        </a>
+      </article>
+
+      <article class="planet-card" data-planet="saturn" data-group="outer" tabindex="0">
+        <h2 class="h3">Saturn</h2>
+        <p>Known for its spectacular rings.</p>
+        <a class="text-link" href="https://en.wikipedia.org/wiki/Saturn" target="_blank" rel="noopener">
+          Learn more (external)
+        </a>
+      </article>
+
+      <article class="planet-card" data-planet="uranus" data-group="outer" tabindex="0">
+        <h2 class="h3">Uranus</h2>
+        <p>An ice giant that spins on its side.</p>
+        <a class="text-link" href="https://en.wikipedia.org/wiki/Uranus" target="_blank" rel="noopener">
+          Learn more (external)
+        </a>
+      </article>
+
+      <article class="planet-card" data-planet="neptune" data-group="outer" tabindex="0">
+        <h2 class="h3">Neptune</h2>
+        <p>Deep blue and extremely windy.</p>
+        <a class="text-link" href="https://en.wikipedia.org/wiki/Neptune" target="_blank" rel="noopener">
+          Learn more (external)
+        </a>
+      </article>
+    </section>
+
+    <p class="status" aria-live="polite" data-filter-status>
+      Showing all planets.
+    </p>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Big Planetarium</p>
+    </div>
+  </footer>
+</body>
+</html>
